@@ -1,1 +1,1 @@
-Welcome to the io-examples wiki!
+[https://github.com/dwoodsDev/io-examples/wiki/Io-Language-Notes](Io Language Notes)
