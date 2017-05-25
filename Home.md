@@ -1,1 +1,1 @@
-[https://github.com/dwoodsDev/io-examples/wiki/Io-Language-Notes](Io Language Notes)
+[Io Language Notes](https://github.com/dwoodsDev/io-examples/wiki/Io-Language-Notes)
